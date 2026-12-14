@@ -532,7 +532,7 @@ function renderSidebar(route){
     '<div class="user-box"><b>'+H(user?user.displayName:'演示学生')+'</b>'+
       '<div>'+H(user?user.id:'')+' · '+H(user&&user.role==='teacher'?'教师（只读演示）':'学生')+'</div>'+
       (MEM_MODE?'<div class="mem-note">浏览器禁用了本地存储：进度仅保存在本次会话</div>':'')+
-      '<div class="ub-row"><span>进度存于本浏览器</span><button class="btn btn-sm btn-ghost btn-danger" data-act="logout">登出</button></div></div></aside>';
+      '<div class="ub-row"><span>进度存于本浏览器</span><button class="btn btn-sm btn-ghost btn-danger" data-act="logout">退出</button></div></div></aside>';
 }
 function renderHead(route){
   const u=route.name==='chapter'?unitById[route.unit]:null;
